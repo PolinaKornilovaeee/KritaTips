@@ -260,6 +260,7 @@ margin-bottom: -40px;
 .hero__img {
   max-width: 100%;
   height: auto;
+  width: 900px;
   animation: floatUp 4.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
   opacity: 0;
   transform: translateY(50px);
