@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Krita Tips — О проекте</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css and js/style.css">
+
+  <style>
+    .about-hero {
+      padding-top: 200px;
+      padding-bottom: 120px;
+    }
+
+    .about-hero__title {
+      font-size: clamp(48px, calc(11.54vw - 18.46px), 96px);
+      font-weight: 500;
+      line-height: 1.1;
+      margin-bottom: 24px;
+      letter-spacing: clamp(-2px, -0.2vw, -1px);
+    }
+
+    .about-hero__desc {
+      font-size: 16px;
+      line-height: 1.6;
+      max-width: 460px;
+      margin-bottom: 0;
+    }
+
+    .about-hero__img {
+      max-width: 100%;
+      height: auto;
+      animation: floatUp 4.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    @keyframes floatUp {
+      0% {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+
+      20% {
+        opacity: 1;
+        transform: translateY(-30px);
+      }
+
+      70% {
+        opacity: 1;
+        transform: translateY(10px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .benefits__badge {
+      background-color: #d9d9d9;
+      color: #1a1a1a;
+      font-size: 18px;
+      padding: 12px 24px;
+      border-radius: 6px;
+      display: inline-block;
+      transition: background-color 0.4s ease, color 0.4s ease;
+    }
+
+    .benefits__badge:hover {
+      background-color: #FF1053;
+      color: #ffffff;
+    }
+
+    .author__text {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .author__gallery img {
+      border-radius: 4px;
+      object-fit: cover;
+      width: 100%;
+      height: 380px;
+    }
+
+    .faq__item {
+      border-bottom: 1px solid #e5e5e5;
+      padding-block: 24px;
+    }
+
+    .faq__question {
+      font-size: 18px;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .faq__toggle {
+      width: 32px;
+      height: 32px;
+      border: none;
+      border-radius: 4px;
+      background-color: #d9d9d9;
+      color: #1a1a1a;
+      font-size: 18px;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background-color 0.2s ease;
+    }
+
+    .faq__toggle:hover {
+      background-color: #bfbfbf;
+    }
+
+    .faq__answer {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #555;
+      max-width: 720px;
+    }
+
+    .about-section-gap {
+      padding-top: 160px;
+    }
+
+    .section-title {
+      font-size: 32px;
+      font-weight: 500;
+    }
+
+    .author-section {
+      padding-top: 200px;
+      padding-bottom: 200px;
+    }
+
+    .accordion-button:focus,
+    .accordion-button:focus-visible,
+    .accordion-button:active {
+      outline: none !important;
+      box-shadow: none !important;
+      border-color: transparent !important;
+      background-color: transparent !important;
+      color: #1a1a1a !important;
+    }
+    .accordion-button::after {
+      display: none !important;
+    }
+  </style>
+</head>
+
+<body>
+
+  <figure class="clouds">
+    <img src="images/cloud1.png" alt="" class="clouds__img clouds__img--big">
+    <img src="images/cloud2.png" alt="" class="clouds__img clouds__img--small">
+  </figure>
+
+  <header class="header">
+    <nav class="container header__inner">
+      <a href="index.html" class="logo">
+        <img src="icons/logo.svg" alt="Логотип KritaTips" class="logo__img">
+        <span class="logo__text">KritaTips</span>
+      </a>
+
+      <ul class="nav__list">
+        <li><a href="galary.html" class="nav__link">Каталог</a></li>
+        <li><a href="#" class="nav__link">Анимация</a></li>
+        <li><a href="galary.html" class="nav__link">Подборка</a></li>
+        <li><a href="about.html" class="nav__link">О проекте</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="about-hero container">
+      <div class="row align-items-center g-4 g-lg-5">
+
+        <article class="col-12 col-lg-6">
+          <h1 class="about-hero__title">О проекте</h1>
+
+          <p class="about-hero__desc">
+            Проект создан для художников, которые уже освоили базу Krita и хотят большего. Здесь собраны продвинутые приемы, разборы и примеры «до/после» — всё в одном месте.
+          </p>
+        </article>
+
+        <figure class="col-12 col-lg-6 d-flex justify-content-center m-0">
+          <img src="images/character.gif" alt="Персонаж Krita Tips" class="about-hero__img">
+        </figure>
+
+      </div>
+    </section>
+
+    <section class="pb-5 about-section-gap container">
+      <div class="row justify-content-center">
+
+        <article class="col-12 col-lg-10 col-xl-8 text-center">
+          <h2 class="section-title mb-4 mb-md-5">Что дает проект?</h2>
+
+          <aside class="d-flex flex-wrap justify-content-center gap-3">
+            <span class="benefits__badge">Пошаговые разборы с примерами</span>
+            <span class="benefits__badge">Экономия времени на поиске</span>
+            <span class="benefits__badge">Все приемы в одном месте</span>
+            <span class="benefits__badge">Личная подборка сохраненных приемов</span>
+          </aside>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="bg-body-tertiary author-section">
+      <div class="container">
+
+        <div class="row align-items-center g-4 g-lg-5">
+
+          <article class="col-12 col-lg-5">
+            <h2 class="section-title mb-4">От автора</h2>
+
+            <p class="author__text mb-3">
+              Я художник-самоучка и автор проекта Krita Tips. Раньше я искал(а) нужные приемы в разрозненных статьях и видео, пока не понял(а), что удобнее собрать все в одном месте. Так появился этот сайт: без лишней теории и воды, только то, что реально помогает в работе.
+            </p>
+
+            <p class="author__text">
+              В первом разделе рассказываю, как устроен сайт и что помогает сэкономить время, во втором — делюсь подборкой техник, которые проверены на практике, а в третьем — отвечаю на частые вопросы. Если вы здесь впервые — начните с раздела «Как работает сайт?».
+            </p>
+          </article>
+
+          <figure class="col-12 col-lg-7 m-0 row g-3 author__gallery">
+
+            <figure class="col-4 m-0">
+              <img src="images/image666.jpg" alt="Работа автора" class="img-fluid" loading="lazy">
+            </figure>
+
+            <figure class="col-4 m-0">
+              <img src="images/image777.jpg" alt="Работа автора" class="img-fluid" loading="lazy">
+            </figure>
+
+            <figure class="col-4 m-0">
+              <img src="images/image888.jpg" alt="Работа автора" class="img-fluid" loading="lazy">
+            </figure>
+
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 container">
+      <div class="row justify-content-center">
+
+        <article class="col-12 col-lg-10 col-xl-8">
+
+          <h2 class="section-title text-center mb-4 mb-md-5">Частые вопросы</h2>
+
+          <div class="accordion accordion-flush" id="faqAccordion">
+
+            <div class="accordion-item faq__item border-top-0">
+
+              <h3 class="accordion-header" id="faqHeading1">
+                <button class="accordion-button faq__question p-0 bg-transparent shadow-none d-flex align-items-center gap-3"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqCollapse1"
+                        aria-expanded="true"
+                        aria-controls="faqCollapse1">
+
+                  <b>1. Нужна ли регистрация, чтобы сохранять приемы?</b>
+                  <b class="faq__toggle ms-auto">−</b>
+
+                </button>
+              </h3>
+
+              <div id="faqCollapse1" class="accordion-collapse collapse show"
+                   aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
+
+                <div class="accordion-body p-0 pt-3">
+                  <p class="faq__answer mb-0">
+                    Нет, регистрация не нужна. Сохраненные приемы хранятся в личной подборке прямо в браузере. Вы можете вернуться к ним в любой момент и не потерять то, что уже отметили.
+                  </p>
+                </div>
+
+              </div>
+            </div>
+
+            <div class="accordion-item faq__item">
+
+              <h3 class="accordion-header" id="faqHeading2">
+                <button class="accordion-button collapsed faq__question p-0 bg-transparent shadow-none d-flex align-items-center gap-3"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqCollapse2"
+                        aria-expanded="false"
+                        aria-controls="faqCollapse2">
+
+                  <b>2. Подходит ли сайт новичкам?</b>
+                  <b class="faq__toggle ms-auto">+</b>
+
+                </button>
+              </h3>
+
+              <div id="faqCollapse2" class="accordion-collapse collapse"
+                   aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
+
+                <div class="accordion-body p-0 pt-3">
+                  <p class="faq__answer mb-0">
+                    Сайт рассчитан на тех, кто уже знаком с базовыми функциями Krita: здесь разобраны только продвинутые приемы и неочевидные связки инструментов. Если база освоена, здесь найдется много полезного.
+                  </p>
+                </div>
+
+              </div>
+            </div>
+
+            <div class="accordion-item faq__item">
+
+              <h3 class="accordion-header" id="faqHeading3">
+                <button class="accordion-button collapsed faq__question p-0 bg-transparent shadow-none d-flex align-items-center gap-3"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqCollapse3"
+                        aria-expanded="false"
+                        aria-controls="faqCollapse3">
+
+                  <b>3. Как часто добавляются новые приемы?</b>
+                  <b class="faq__toggle ms-auto">+</b>
+
+                </button>
+              </h3>
+
+              <div id="faqCollapse3" class="accordion-collapse collapse"
+                   aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
+
+                <div class="accordion-body p-0 pt-3">
+                  <p class="faq__answer mb-0">
+                    Новые приемы появляются по мере того, как я нахожу и проверяю их сама. Следить за обновлениями можно в разделе «Свежие материалы» или через подписку — информация о новых приемах будет приходить сама.
+                  </p>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <section class="container footer__inner">
+
+      <section class="footer__subscribe">
+        <p class="footer__subscribe-text">Получать информацию о новых приемах</p>
+
+        <form class="footer__form" action="#" method="POST" novalidate>
+          <input type="email" placeholder="E-mail:" class="footer__input" required>
+          <button type="button" class="footer__submit" aria-label="Подписаться">&rarr;</button>
+        </form>
+      </section>
+
+      <section class="footer__bottom">
+        <a href="#" class="footer__top-btn">Наверх</a>
+        <span class="footer__phone">+7 (987) 354 78 77</span>
+        <p class="footer__copyright">&copy; 2026 Krita Tips</p>
+      </section>
+
+    </section>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="Code.js"></script>
+
+  <script>
+    const faqAccordion = document.getElementById('faqAccordion');
+
+    if (faqAccordion) {
+
+      faqAccordion.addEventListener('show.bs.collapse', (e) => {
+        const btn = document.querySelector(`[data-bs-target="#${e.target.id}"] .faq__toggle`);
+
+        if (btn) {
+          btn.textContent = '−';
+        }
+      });
+
+      faqAccordion.addEventListener('hide.bs.collapse', (e) => {
+        const btn = document.querySelector(`[data-bs-target="#${e.target.id}"] .faq__toggle`);
+
+        if (btn) {
+          btn.textContent = '+';
+        }
+      });
+
+    }
+  </script>
+
+</body>
+</html>

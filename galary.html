@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krita Tips — Каталог приемов</title>
+  
+  <link rel="stylesheet" href="css and js/other.css">
+</head>
+<body id="top">
+
+ 
+  <figure class="clouds">
+    <img src="images/cloud1.png" alt="" class="clouds__img clouds__img--big">
+    <img src="images/cloud2.png" alt="" class="clouds__img clouds__img--small">
+  </figure>
+
+ 
+  <header class="header">
+    <nav class="container header__inner">
+      <a href="index.html" class="logo">
+        <img src="icons/logo.svg" alt="Логотип KritaTips" class="logo__img">
+        <span class="logo__text">KritaTips</span>
+      </a>
+
+      <ul class="nav__list">
+        <li><a href="#" class="nav__link nav__link--catalog">Каталог</a></li>
+        <li><a href="#" class="nav__link">Анимация</a></li>
+        <li><a href="#" class="nav__link">Подборка</a></li>
+        <li><a href="Bootstrap.html" class="nav__link">О проекте</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <main>
+    <section class="hero">
+      <article class="container hero__inner">
+        
+       
+        <article class="hero__content">
+          <h1 class="hero__title">Каталог приемов</h1>
+          <p class="hero__desc">
+            Продвинутые техники Krita в одном каталоге. Фильтруй по разделу и сложности, чтобы быстрее найти подходящий прием.
+          </p>
+          
+          <form class="hero__search" action="#" method="GET" role="search">
+  <input type="search" name="q" placeholder="Поиск" aria-label="Поиск приемов" class="hero__search-input">
+  
+  <button type="button" class="hero__search-btn">Найти</button>
+</form>
+        </article>
+
+       
+        <aside class="hero__media">
+          <img src="images/character.gif" alt="Персонаж Krita Tips" class="hero__img" id="character">
+        </aside>
+
+      </article>
+    </section>
+	 
+	 
+<section class="categories">
+  <h2 class="categories__title">Разделы</h2>
+
+    <ul class="categories__list">
+  <li>
+    <input type="checkbox" id="cat-all" class="filter-check">
+    <label for="cat-all" class="categories__btn">Все</label>
+  </li>
+  <li>
+    <input type="checkbox" id="cat-filters" class="filter-check">
+    <label for="cat-filters" class="categories__btn">Фильтры</label>
+  </li>
+  <li>
+    <input type="checkbox" id="cat-gmic" class="filter-check">
+    <label for="cat-gmic" class="categories__btn">GMIC-Qt</label>
+  </li>
+  <li>
+    <input type="checkbox" id="cat-brushes" class="filter-check">
+    <label for="cat-brushes" class="categories__btn">Кисти</label>
+  </li>
+  <li>
+    <input type="checkbox" id="cat-blend" class="filter-check">
+    <label for="cat-blend" class="categories__btn categories__btn--wide">Реж. наложения</label>
+  </li>
+  <li>
+    <input type="checkbox" id="cat-styles" class="filter-check">
+    <label for="cat-styles" class="categories__btn">Стили слоев</label>
+  </li>
+  <li>
+    <input type="checkbox" id="cat-timelapse" class="filter-check">
+    <label for="cat-timelapse" class="categories__btn">Таймлапс</label>
+  </li>
+  <li>
+    <input type="checkbox" id="cat-export" class="filter-check">
+    <label for="cat-export" class="categories__btn">Экспорт</label>
+  </li>
+</ul>
+	  
+</section>
+	  
+
+<section class="difficulty">
+  <h2 class="difficulty__title">Сложность</h2>
+
+  <ul class="difficulty__list">
+  <li>
+    <input type="checkbox" id="level-any" class="filter-check">
+    <label for="level-any" class="difficulty__btn">Любая</label>
+  </li>
+  <li>
+    <input type="checkbox" id="level-beginner" class="filter-check">
+    <label for="level-beginner" class="difficulty__btn">Начальная</label>
+  </li>
+  <li>
+    <input type="checkbox" id="level-medium" class="filter-check">
+    <label for="level-medium" class="difficulty__btn">Средняя</label>
+  </li>
+  <li>
+    <input type="checkbox" id="level-advanced" class="filter-check">
+    <label for="level-advanced" class="difficulty__btn">Продвинутая</label>
+  </li>
+</ul>
+</section>
+	  
+ <section class="cards">
+  <h2 class="cards__title">Каталог приемов</h2>
+
+  <ul class="cards__list">
+    <li class="cards__item">
+      <article class="card">
+		  
+		  <img class="card__image" src="images/9card.png" alt="Описание урока">
+			<h3 class="card__title">Карта градиента</h3>
+			<p class="card__description">Фмльтры</p>
+       
+		 
+      </article>
+    </li>
+
+    <li class="cards__item">
+      <article class="card">
+		  
+		<img class="card__image" src="images/10card.png" alt="Описание урока">
+		<h3 class="card__title">Мягкие/жесткие переходы</h3>
+		<p class="card__description">Кисти</p>
+        
+      </article>
+    </li>
+
+    <li class="cards__item">
+      <article class="card">
+		  
+		 
+        <img class="card__image" src="images/15card.png" alt="Описание урока">
+        <h3 class="card__title">Полутон</h3>
+        <p class="card__description">Фильтры</p>
+      </article>
+    </li>
+	  <li class="cards__item card--hidden">
+		  <article class="card">
+			 <img class="card__image" src="images/GifkaChel.gif" alt="Описание урока">
+        <h3 class="card__title">Автозапись таймлапса</h3>
+        <p class="card__description">Таймлапс</p>
+		  </article>
+		</li>
+
+	<li class="cards__item card--hidden">
+	  <article class="card">
+		<img class="card__image" src="images/12card.png" alt="Описание урока">
+        <h3 class="card__title">Текстурные кисти</h3>
+        <p class="card__description">Кисти</p>
+	  </article>
+	</li>
+
+	<li class="cards__item card--hidden">
+	  <article class="card">
+		 <img class="card__image" src="images/8card.png" alt="Описание урока">
+        <h3 class="card__title">Chromatic Aberrations</h3>
+        <p class="card__description">G'MIC-Qt</p>
+	  </article>
+	</li>
+  </ul>
+
+  <button class="cards__more" type="button">Показать ещё</button>
+</section>
+	  
+  </main>
+	
+<footer class="footer">
+  <section class="container footer__inner">
+    <section class="footer__subscribe">
+      <p class="footer__subscribe-text">Получать информацию о новых приемах</p>
+      <form class="footer__form" action="#" method="POST" novalidate>
+        <input type="email" placeholder="E-mail:" class="footer__input" required>
+        <button type="button" class="footer__submit" aria-label="Подписаться">
+          &rarr;
+        </button>
+      </form>
+    </section>
+
+    <section class="footer__bottom">
+     <a href="#top" class="footer__top-btn">Наверх</a>
+      <span class="footer__phone">+7 (987) 354 78 77</span>
+      <p class="footer__copyright">&copy; 2026 Krita Tips</p>
+    </section>
+  </section>
+</footer>
+
+
+  <script>
+    const character = document.getElementById('character');
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') {
+        character.style.animation = 'none';
+        void character.offsetWidth;
+        character.style.animation = '';
+      }
+    });
+
+    const bigCloud = document.querySelector('.clouds__img--big');
+    const smallCloud = document.querySelector('.clouds__img--small');
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') {
+        bigCloud.style.animation = 'none';
+        void bigCloud.offsetWidth;
+        bigCloud.style.animation = '';
+
+        smallCloud.style.animation = 'none';
+        void smallCloud.offsetWidth;
+        smallCloud.style.animation = '';
+      }
+    });
+  </script>
+	
+	 <script>
+	  const moreButton = document.querySelector('.cards__more');
+	  const hiddenCards = document.querySelectorAll('.card--hidden');
+
+	 moreButton.addEventListener('click', () => {
+  hiddenCards.forEach(card => {
+    card.classList.remove('card--hidden');
+    card.classList.add('card--show');
+  });
+
+  moreButton.style.display = 'none';
+
+  setTimeout(() => {
+    const firstNewCard = hiddenCards[0];
+    const cardPosition = firstNewCard.getBoundingClientRect().top + window.scrollY;
+    const scrollPosition = cardPosition - (window.innerHeight / 2) + (firstNewCard.offsetHeight / 2);
+
+    window.scrollTo({
+      top: scrollPosition,
+      behavior: 'smooth'
+    });
+  }, 100);
+});
+	</script>
+
+</body>
+</html>
