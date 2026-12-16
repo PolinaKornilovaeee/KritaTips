@@ -260,17 +260,16 @@ margin-bottom: -40px;
 .hero__img {
   max-width: 100%;
   height: auto;
-  width: 600px;
   animation: floatUp 4.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
   opacity: 0;
-  transform: translateY(50px);
+  transform: translateY(50px) scale(1.5);
+  transform-origin: center;
 }
-
 @keyframes floatUp {
-  0%   { opacity: 0; transform: translateY(50px); }
-  20%  { opacity: 1; transform: translateY(-30px); }
-  70%  { opacity: 1; transform: translateY(10px); }
-  100% { opacity: 1; transform: translateY(0); }
+  0%   { opacity: 0; transform: translateY(50px) scale(1.5); }
+  20%  { opacity: 1; transform: translateY(-30px) scale(1.5); }
+  70%  { opacity: 1; transform: translateY(10px) scale(1.5); }
+  100% { opacity: 1; transform: translateY(0) scale(1.5); }
 }
 
 @keyframes cloudUpBig {
