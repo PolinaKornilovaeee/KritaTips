@@ -179,19 +179,19 @@ html {
 @keyframes floatUp {
   0% {
     opacity: 0;
-    transform: translateY(50px);
+    transform: translateY(50px) scale(1.5);
   }
   20% {
     opacity: 1;
-    transform: translateY(-30px);
+    transform: translateY(-30px) scale(1.5);
   }
   70% {
     opacity: 1;
-    transform: translateY(10px);
+    transform: translateY(10px) scale(1.5);
   }
   100% {
     opacity: 1;
-    transform: translateY(0);
+    transform: translateY(0) scale(1.5);
   }
 }
 
